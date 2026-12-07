@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 361" role="img" aria-labelledby="title description" font-family="system-ui, Segoe UI, sans-serif">
+<title id="title">Kenya annual inflation</title>
+<desc id="description">Published KNBS year-on-year inflation, in percent. Exact values are in the accompanying table.</desc>
+<rect width="800" height="361" rx="16" fill="#f6f6f0"/>
+<text x="34" y="44" fill="#162b27" font-size="27" font-weight="700">Kenya annual inflation</text>
+<text x="35" y="70" fill="#456059" font-size="14">Change from the same month a year earlier (%)</text>
+<line x1="76" y1="278.0" x2="723" y2="278.0" stroke="#b0bfb8"/><text x="62" y="282.0" text-anchor="end" fill="#456059" font-size="13">0</text>
+<line x1="76" y1="233.5" x2="723" y2="233.5" stroke="#d3ddd5"/><text x="62" y="237.5" text-anchor="end" fill="#456059" font-size="13">2</text>
+<line x1="76" y1="189.0" x2="723" y2="189.0" stroke="#d3ddd5"/><text x="62" y="193.0" text-anchor="end" fill="#456059" font-size="13">4</text>
+<line x1="76" y1="144.5" x2="723" y2="144.5" stroke="#d3ddd5"/><text x="62" y="148.5" text-anchor="end" fill="#456059" font-size="13">6</text>
+<line x1="76" y1="100.0" x2="723" y2="100.0" stroke="#d3ddd5"/><text x="62" y="104.0" text-anchor="end" fill="#456059" font-size="13">8</text>
+<path d="M 76.0 177.9 L 129.9 177.9 L 183.8 180.1 L 237.8 182.3 L 291.7 180.1 L 345.6 153.4 L 399.5 128.9 L 453.4 135.6 L 507.3 133.4 L 561.2 131.2 L 615.2 126.7 L 669.1 115.6 L 723.0 108.9" fill="none" stroke="#15604b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="76.0" cy="177.9" r="3" fill="#15604b"/>
+<circle cx="129.9" cy="177.9" r="3" fill="#15604b"/>
+<circle cx="183.8" cy="180.1" r="3" fill="#15604b"/>
+<circle cx="237.8" cy="182.3" r="3" fill="#15604b"/>
+<circle cx="291.7" cy="180.1" r="3" fill="#15604b"/>
+<circle cx="345.6" cy="153.4" r="3" fill="#15604b"/>
+<circle cx="399.5" cy="128.9" r="3" fill="#15604b"/>
+<circle cx="453.4" cy="135.6" r="3" fill="#15604b"/>
+<circle cx="507.3" cy="133.4" r="3" fill="#15604b"/>
+<circle cx="561.2" cy="131.2" r="3" fill="#15604b"/>
+<circle cx="615.2" cy="126.7" r="3" fill="#15604b"/>
+<circle cx="669.1" cy="115.6" r="3" fill="#15604b"/>
+<circle cx="723.0" cy="108.9" r="3" fill="#15604b"/>
+<text x="76.0" y="305" text-anchor="middle" fill="#456059" font-size="13">Nov 2025</text>
+<text x="399.5" y="305" text-anchor="middle" fill="#456059" font-size="13">May 2026</text>
+<text x="723.0" y="305" text-anchor="middle" fill="#456059" font-size="13">Nov 2026</text>
+<circle cx="723.0" cy="108.9" r="5" fill="#15604b" stroke="#f6f6f0" stroke-width="2"/>
+<text x="734.0" y="112.9" fill="#15604b" font-size="15" font-weight="700">7.6%</text>
+<text x="35" y="338" fill="#456059" font-size="13">Source · Kenya National Bureau of Statistics</text>
+</svg>
